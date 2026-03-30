@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+boto3>=1.28.0
+claude-agent-sdk
+anyio>=4.0
